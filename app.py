@@ -21,7 +21,7 @@ except ImportError:
     HAS_CROPPER = False
 
 MODEL_URL = "https://huggingface.co/Dibachain/Platrix/resolve/main/ocr_crnn.onnx"
-MODEL_DIR = Path(__file__).parent / "models"
+MODEL_DIR = Path(__file__).parent 
 MODEL_PATH = MODEL_DIR / "ocr_crnn.onnx"
 
 LABELS = [
