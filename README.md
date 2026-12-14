@@ -1,57 +1,36 @@
-# سامانه تشخیص پلاک خودرو ایرانی
+# 🚗 Iranian License Plate Recognition
+### سامانه تشخیص پلاک خودرو ایرانی
 
-اپلیکیشن تحت وب برای تشخیص و خواندن پلاک ملی ایران با **Streamlit** و مدل **ONNX CRNN** تخصصی.
+![Banner](banner.png)
 
-## امکانات
+اپلیکیشن تحت وب برای تشخیص و خواندن پلاک ملی ایران با Streamlit و مدل ONNX CRNN.
 
-- رابط فارسی RTL با تم مشکی–طلایی
-- انتخاب دستی محدوده پلاک روی تصویر (کادر تعاملی)
-- مدل CRNN آموزش‌دیده روی پلاک ایرانی (نه OCR عمومی)
-- پیش‌پردازش استاندارد (CLAHE، bilateral، unsharp)
-- دیکد CTC و قالب‌بندی خروجی استاندارد: `۱۲ ب ۳۴۵ | ۶۷`
-- امکان اصلاح دستی نتیجه
+---
 
-## اجرا
+## ✨ امکانات
+- تشخیص و خواندن پلاک خودروهای ایرانی از روی تصویر
+- رابط کاربری تعاملی با Streamlit
+- پردازش سریع با ONNX Runtime
+- پشتیبانی از برش دستی تصویر (در صورت نیاز)
 
-```bash
-python -m venv .venv
+---
 
-# ویندوز
-.venv\Scripts\activate
+## 🛠️ تکنولوژی‌ها
+- Python
+- Streamlit
+- ONNX Runtime
+- OpenCV
+- NumPy
+- Pillow
 
-# مک / لینوکس
-source .venv/bin/activate
+---
 
+## 🚀 اجرای پروژه
+
+`bash
 pip install -r requirements.txt
 streamlit run app.py
-```
+🔗 لینک‌ها
 
-مدل در اولین اجرا از Hugging Face دانلود می‌شود و در پوشه `models/` ذخیره می‌گردد.
-
-## ساختار
-
-```
-iran_plate_ocr/
-├── app.py
-├── requirements.txt
-├── README.md
-└── models/          # مدل در اولین اجرا دانلود می‌شود
-```
-
-## مدل
-
-- منبع: [Dibachain/Platrix](https://huggingface.co/Dibachain/Platrix)
-- فایل: `ocr_crnn.onnx`
-- ورودی: تصویر خاکستری ۱۲۸×۳۲
-
-## وابستگی‌ها
-
-- streamlit
-- onnxruntime
-- opencv-python-headless
-- streamlit-cropper
-- Pillow, numpy, requests
-
-## نکته
-
-این پروژه جنبه آموزشی دارد. دقت به کیفیت تصویر، زاویه و انتخاب درست محدوده پلاک وابسته است.
+· GitHub Repository: https://github.com/ebrahimisahar3976-arch/iranian-plate-recognition
+· Model Source: https://huggingface.co/Dibachain/Platrix
