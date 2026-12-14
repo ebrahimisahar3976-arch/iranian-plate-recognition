@@ -11,7 +11,7 @@
 ## 🌐 دموی آنلاین (اجرای مستقیم)
 اپ را می‌توانید همین الان به صورت آنلاین تست کنید و عکس پلاک آپلود کنید:
 
-👉 [https://xnpces54mmr.streamlit.app](https://xnpces54mmr.streamlit.app)
+👉 [https://iranian-plate-recognition-3hsemlbgdz5xnpces54mmr.streamlit.app/](https://iranian-plate-recognition-3hsemlbgdz5xnpces54mmr.streamlit.app/)
 
 ---
 
@@ -40,6 +40,6 @@ pip install -r requirements.txt
 streamlit run app.py
 🔗 لینک‌ها
 
-· 🌐 Online Demo (Streamlit): https://xnpces54mmr.streamlit.app
+· 🌐 Online Demo (Streamlit): https://iranian-plate-recognition-3hsemlbgdz5xnpces54mmr.streamlit.app/
 · 💻 GitHub Repository: https://github.com/ebrahimisahar3976-arch/iranian-plate-recognition
 · 🤗 Model Source: https://huggingface.co/Dibachain/Platrix
