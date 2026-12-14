@@ -1,9 +1,17 @@
-# 🚗 Iranian License Plate Recognition
-### سامانه تشخیص پلاک خودرو ایرانی
+# 🚗 سامانه تشخیص پلاک خودرو ایرانی
 
 ![Banner](banner.png)
 
-اپلیکیشن تحت وب برای تشخیص و خواندن پلاک ملی ایران با Streamlit و مدل ONNX CRNN.
+<div align="center">
+  <b>اپلیکیشن تحت وب برای تشخیص و خواندن پلاک ملی ایران با Streamlit و مدل ONNX CRNN</b>
+</div>
+
+---
+
+## 🌐 دموی آنلاین (اجرای مستقیم)
+اپ را می‌توانید همین الان به صورت آنلاین تست کنید و عکس پلاک آپلود کنید:
+
+👉 [https://xnpces54mmr.streamlit.app](https://xnpces54mmr.streamlit.app)
 
 ---
 
@@ -12,6 +20,7 @@
 - رابط کاربری تعاملی با Streamlit
 - پردازش سریع با ONNX Runtime
 - پشتیبانی از برش دستی تصویر (در صورت نیاز)
+- خروجی متنی دقیق با مدل CRNN
 
 ---
 
@@ -25,12 +34,12 @@
 
 ---
 
-## 🚀 اجرای پروژه
-
+## 🚀 اجرای پروژه به صورت لوکال
 `bash
 pip install -r requirements.txt
 streamlit run app.py
 🔗 لینک‌ها
 
-· GitHub Repository: https://github.com/ebrahimisahar3976-arch/iranian-plate-recognition
-· Model Source: https://huggingface.co/Dibachain/Platrix
+· 🌐 Online Demo (Streamlit): https://xnpces54mmr.streamlit.app
+· 💻 GitHub Repository: https://github.com/ebrahimisahar3976-arch/iranian-plate-recognition
+· 🤗 Model Source: https://huggingface.co/Dibachain/Platrix
